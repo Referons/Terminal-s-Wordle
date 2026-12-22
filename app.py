@@ -59,7 +59,7 @@ def play_wordle() -> None:
         print_board(history, word_len, max_attempts)
 
         while True:
-            guess = input(f"Guess {len(history) + 1}/{max_attempts} ({word_len} harf) : ").strip().upper()
+            guess = input(f"Guess {len(history) + 1}/{max_attempts} ({word_len} letters) : ").strip().upper()
             if len(guess) == word_len and guess.isalpha():
                 break
             print(f"Try a word with {word_len} letter")
